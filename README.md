@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me MEZIANE Mouad:
 Hi, I'm Mouad — an AI & Data enthusiast building intelligent systems from raw data to real-world impact.<br><br>I’m a Master’s graduate in Artificial Intelligence & Digital Computing, with hands-on experience designing end-to-end data pipelines and machine learning systems. My work sits at the intersection of:<br><br>🔹 Data Engineering — building scalable ETL pipelines (Spark, HDFS, Hive, Airflow, NiFi), data lake architectures , and metadata tracking with Atlas.<br><br>🔹 Data Science — extracting insights through statistical modeling, feature engineering, and experimentation.<br><br>🔹 AI Engineering — developing ML/DL models, exploring reinforcement learning, and working with modern approaches like Open Vocabulary Object Detection.<br><br>What drives me is not just training models — but engineering robust systems where data flows reliably, models are reproducible, and decisions are measurable.
 
 
